@@ -21,8 +21,11 @@ const GROUP_1_TARGET = 'https://hotnews.daily24.blog';
 
 const DOMAIN_GROUPS = {
   //Nhóm mới
-  'https://aiusnews.cfx.bz': ['hotaius.com','hotnewsaius.com','newshotai.com','newsaius.com','aihotnewsus.com'],
-  'https://vtusnews.cfx.bz': ['vthotnews.com','vtusnewshot.com','hotusnewsvt.com','newshotus.com','newsviralus.com'],
+  //'https://aiusnews.cfx.bz': ['hotaius.com','hotnewsaius.com','newshotai.com','newsaius.com','aihotnewsus.com'],
+  'https://aiusnews.cafex.biz': ['hotaius.com','hotnewsaius.com','newshotai.com','newsaius.com','aihotnewsus.com'],
+  
+  //'https://vtusnews.cfx.bz': ['vthotnews.com','vtusnewshot.com','hotusnewsvt.com','newshotus.com','newsviralus.com'],
+  'https://vtusnewslee.cafex.biz': ['vthotnews.com','vtusnewshot.com','hotusnewsvt.com','newshotus.com','newsviralus.com'],
   // Nhóm 1
   //'https://aivip.cfx.bz': ['aivipus.com','aiusvip.com','aiusvipus.com','hotaivip.com','hotnewsaivip.com','echobeats.org', 'noteplay.org', 'soundlovers.net', 'hotvibetunes.com', 'rhythmwave.net',  'mynewsus.com','fastnewsus.com','newsloveus.com','newsloveus.com','myfastnewsus.com'],
   'https://aivip.cafex.biz': ['aivipus.com','aiusvip.com','aiusvipus.com','hotaivip.com','hotnewsaivip.com','echobeats.org', 'noteplay.org', 'soundlovers.net', 'hotvibetunes.com', 'rhythmwave.net',  'mynewsus.com','fastnewsus.com','newsloveus.com','newsloveus.com','myfastnewsus.com'],
@@ -34,7 +37,8 @@ const DOMAIN_GROUPS = {
   'https://viralus.cafex.biz': ['celebtopus.com','topusceleb.com','topcelebus.com','viralcelebus.com','viralcelebtopus.com','viraltopus.com', 'viralhotus.com', 'viraldailyus.com', 'virallivetop.com', 'livetopviral.com'],
 
   // Nhóm 2
-  'https://leeus.cfx.bz': ['hotmusicpulse.com', 'rhythmwavenews.com', 'echobeats.net', 'tracklovers.net', 'hotnewsusvip.com'],
+  //'https://leeus.cfx.bz': ['hotmusicpulse.com', 'rhythmwavenews.com', 'echobeats.net', 'tracklovers.net', 'hotnewsusvip.com'],
+  'https://leeus.cafex.biz': ['hotmusicpulse.com', 'rhythmwavenews.com', 'echobeats.net', 'tracklovers.net', 'hotnewsusvip.com'],
   //'https://leeus.daily24.blog': ['hotmusicpulse.com', 'rhythmwavenews.com', 'echobeats.net', 'tracklovers.net', 'hotnewsusvip.com'],
 
   // Nhóm 3
@@ -45,11 +49,13 @@ const DOMAIN_GROUPS = {
   //'https://vtus.daily24.blog': ['melodyhubs.com', 'groovenations.com', 'songverse.net', 'echobeatz.com', 'noteplay.xyz'],
 
   // Nhóm 4
-  'https://local.cfx.bz': ['lyriczone.net', 'trackloversnews.com', 'basslinehubnews.com', 'songversenews.com', 'vibetunes.org'],
+  //'https://local.cfx.bz': ['lyriczone.net', 'trackloversnews.com', 'basslinehubnews.com', 'songversenews.com', 'vibetunes.org'],
+  'https://local.cafex.biz': ['lyriczone.net', 'trackloversnews.com', 'basslinehubnews.com', 'songversenews.com', 'vibetunes.org'],
   //'https://local.daily24.blog': ['lyriczone.net', 'trackloversnews.com', 'basslinehubnews.com', 'songversenews.com', 'vibetunes.org'],
 
   //Nhóm
-    'https://viralamazingnew.cfx.bz': ['newsvibeus.com','infopulseus.com','corewireus.com','briefsphereus.com','zenithfeedus.com'],
+    //'https://viralamazingnew.cfx.bz': ['newsvibeus.com','infopulseus.com','corewireus.com','briefsphereus.com','zenithfeedus.com'],
+    'https://viralamazingnewlee.cafex.biz': ['newsvibeus.com','infopulseus.com','corewireus.com','briefsphereus.com','zenithfeedus.com'],
   // Nhóm 5
   'https://aius.cfx.bz': ['newslovekaka.com','tonewsus.com','topnewsceleb.com','celebnewsus.com','livenewsuslove.com','hoanewsus.com', 'lyriczones.com', 'beatstationnews.com', 'basslinehubus.com', 'soundloversus.com', 'hoausnews.com', 'lyriczone.org', 'beatstation.net', 'basslinehub.net', 'soundloversnews.com'],
   //'https://aius.daily24.blog': ['hoanewsus.com', 'lyriczones.com', 'beatstationnews.com', 'basslinehubus.com', 'soundloversus.com', 'hoausnews.com', 'lyriczone.org', 'beatstation.net', 'basslinehub.net', 'soundloversnews.com'],
